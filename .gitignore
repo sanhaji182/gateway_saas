@@ -1,0 +1,7 @@
+# Submodule repos — masing-masing punya git sendiri
+gateway/
+gateway_cloud/
+
+# OS
+.DS_Store
+Thumbs.db
